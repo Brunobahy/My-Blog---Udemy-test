@@ -1,0 +1,278 @@
+:root {
+    --azul: #77BEF0;
+    --amarelo: #FFCB61;
+    --laranja: #FF894F;
+    --vermelho: #EA5B6F;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    text-decoration: none;
+    color: black;
+    list-style: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    user-select: none;
+    text-transform: capitalize;
+}
+
+.cabecalho {
+    display: flex;
+    padding: 20px 25px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--azul);
+}
+
+.cabecalho_title{
+    color: #FFF;
+    font-size: 30px;
+}
+
+.cabecalho .list {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+} 
+
+
+
+.list a {
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold;
+    transition: all 300ms ease-in-out;
+}
+
+.list a:hover {
+    color: #d0d0d0;
+}
+
+.post_list_container {
+    width: 8vw;
+    height: 100vh;
+    padding: 0 1vw;
+    position: absolute;
+    left: 0;
+}
+
+._list_title {
+    font-size: 25px;
+    margin-bottom: 10px;
+    display: block;
+    text-transform: capitalize;
+    color: var(--azul);
+    text-decoration: underline;
+}
+
+._list_ {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.post_list_item,
+a {
+    width: 100%;
+    text-wrap: nowrap;
+    overflow: hidden;
+    transition: all 300ms ease-in-out;
+    user-select: none;
+    text-transform: capitalize;
+}
+
+.post_list_item:hover,
+.post_list_item:hover a {
+    transform: scale(1.1);
+    color: var(--azul);
+}
+
+.body_home {
+    display: flex;
+    padding-top: 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 150px;
+    align-items: center;
+}
+
+.home_title {
+    font-size: 100px;
+    color: var(--vermelho);
+    user-select: none;
+}
+
+.formulario {
+    height: 40vh;
+    width: 40vw;
+    position: relative;
+    border-radius: 20px;
+    border: var(--azul) 4px solid;
+    box-shadow: 0px 10px 20px var(--azul);
+    overflow: contain;
+    padding: 10px;
+}
+
+.text_area {
+    border: none;
+    background-color: none;
+    width: 100%;
+    height: 90%;
+    padding: 10px;
+    font-size: 15px;
+    outline: none;
+}
+
+
+.btn {
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+    border: none;
+    background-color: var(--azul);
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 10px 0;
+    color: white;
+    font-weight: bold;
+}
+
+.title {
+    border: none;
+    border-bottom: 2px solid var(--azul);
+    outline: none;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--vermelho);
+}
+
+
+/* Published Page */
+
+.title_published {
+    font-size: 50px;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.published_list {
+    display: flex;
+    margin: 50px 50px;
+    flex-wrap: wrap;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+}
+
+.published_card {
+    width: 20vw;
+    height: 20vh;
+    border: 1px solid var(--azul);
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    box-shadow: 0px 15px 20px var(--azul);
+    position: relative;
+}
+
+.published_card_title {
+    width: 100%;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.published_card_text {
+    text-wrap: wrap;
+    overflow: clip;
+    line-height: 20px;
+    max-height: 110px;
+    padding-top: 10px;
+    text-overflow: ellipsis;
+}
+
+.readMore {
+    color: blue;
+    position: absolute;
+    bottom: 5px;
+    right: 10px;
+}
+
+/* Posts  */
+
+.post_container {
+    margin: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5vh;
+}
+
+.post_title {
+    font-size: 50px;
+    text-align: center;
+}
+
+.post_text {
+    font-size: 25px;
+    width: 50%;
+    line-height: 120%;
+    overflow: auto;
+    white-space: pre-line;
+}
+
+.post_forms {
+    display: flex;
+}
+
+.invisivel {
+    display: none;
+}
+
+.post_forms {
+    display: flex;
+    gap: 50px;
+}
+
+
+.edit {
+    border: none;
+    background-color: var(--amarelo);
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    width: 100px;
+}
+
+.excluir {
+    border: none;
+    background-color: var(--vermelho);
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    color: white;
+    font-weight: bold;
+    width: 100px;
+}
+
+.edit_container{
+    display: flex;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    padding: 150px;
+    flex-direction: column;
+    text-transform: capitalize;
+}

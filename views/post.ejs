@@ -1,0 +1,19 @@
+<%- include("partials/header.ejs") %>
+    <div class="post_container">
+        <h1 class="post_title">
+            <%= title %>
+        </h1>
+        <p class="post_text">
+            <%= text%>
+        </p>
+        <div class="post_forms">
+
+            <form action="/" method="POST">
+                <button class="edit" type="/" name="index" value=<%=index%>>Edit</button>
+            </form>
+            <form action="/delete" method="POST">
+                <button class="excluir" type="/" name="index" value="<%=index%>" value="OK">excluir</button>
+            </form>
+        </div>
+    </div>
+    <%- include("partials/footer.ejs") %>

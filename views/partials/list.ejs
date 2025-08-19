@@ -1,0 +1,14 @@
+<div class="post_list_container">
+    <h3 class="_list_title">published</h3>
+    <% if(locals.list){%>
+        <ul class="_list_">
+            <% for(var i=0;i <list.length;i++) {%>
+                <li class="post_list_item">
+                    <a href="/post/<%=list[i].title%>">
+                        <%= list[i].title %>
+                    </a>
+                </li>
+                <% } %>
+        </ul>
+        <% }%>
+</div>

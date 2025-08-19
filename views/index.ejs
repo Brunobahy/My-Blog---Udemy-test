@@ -1,0 +1,16 @@
+<%- include("partials/header.ejs") %>
+
+    <body>
+        <div class="body_home">
+            <%- include("partials/list.ejs") %>
+                <h1 class="home_title">Wellcome to my blog</h1>
+
+                <form class="formulario" action="/submit" method="POST">
+                    <input type="text" required placeholder="Title" name="title" class="title">
+                    <textarea placeholder="Make a post" class="text_area" id="text" name="text"></textarea>
+                    <button class="btn" type="/" value="OK">Postar</button>
+                </form>
+        </div>
+    </body>
+
+    <%- include("partials/footer.ejs") %>

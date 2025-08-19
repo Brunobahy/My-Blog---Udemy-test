@@ -1,0 +1,10 @@
+<%- include('partials/header.ejs') %>
+<div class="edit_container">
+    <h1 class="edit_title">Editando: <%=title%> </h1>
+    <form class="formulario" action="/edit" method="POST">
+        <input type="text" required placeholder="Title" name="title" class="title" value="<%=title%>">
+        <textarea placeholder="Make a post" class="text_area" id="text" name="text"><%=text%></textarea>
+        <input type="text" placeholder="Title" name="index" class="invisivel" value="<%=index%>">
+        <button class="btn" type="/" value="OK">Save</button>
+    </form>
+</div>

@@ -1,0 +1,24 @@
+<%- include("partials/header.ejs") %>
+    <% if(post.length>0){%>
+        <h1 class="title_published">My posts</h1>
+
+        <ul class="published_list">
+            <% for(var i=0; i <post.length;i++) {%>
+                <% var link = "/post/"+ post[i].title%>
+                <li >
+                    <a href="<%= link %>" class="published_card" >
+                        <h3 class="published_card_title">
+                            <%=post[i].title%>
+                        </h3>
+                        <p class="published_card_text">
+                            <%=post[i].text%>
+                        </p>
+                        <p class="readMore">Ler Mais</p>
+                    </a>
+                </li>
+                <% } %>
+        </ul>
+        <%} else {%>
+            <h1 class="title_published">there's no post</h1>
+            <% }%>
+                <%- include("partials/footer.ejs") %>
